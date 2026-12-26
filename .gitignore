@@ -1,0 +1,9 @@
+# Yours: the projects, the journal, the alarm's address and memory
+/PROJECTS.md
+/journal/*
+!/journal/.gitkeep
+/night/address
+/night/memory.json
+/night/*.tmp
+__pycache__/
+.DS_Store
